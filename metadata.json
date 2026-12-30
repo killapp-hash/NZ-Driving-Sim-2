@@ -1,0 +1,6 @@
+{
+  "name": "SH 47 — Kemp Road",
+  "description": "A rainy 10-minute 3D driving simulator along a narrow two-lane New Zealand countryside highway through the town of Kemp and its five side streets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
